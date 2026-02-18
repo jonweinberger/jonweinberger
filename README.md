@@ -1,39 +1,43 @@
 ## Hi there 👋 I'm Jonathan Weinberger
 
 ### 🚀 About Me
-I’m an **Engineering Leader, Educator, and Founder** with deep expertise in **C++, AI, and scalable software systems**.  
-Currently serving as **Dean of the School of Engineering at TMU**, I’ve built innovative programs in **AI, game development, and cybersecurity** while also launching successful ventures like **GameDevHQ**, a global training platform for developers.  
+I’m a **Principal Software Engineer & Tools Developer** specializing in **C++ and C#**, with deep experience building **real-time systems, developer tooling, and high-performance applications**.
 
-I thrive at the intersection of **education, engineering leadership, and high-performance computing**, with a strong focus on:
-- Building **low-latency systems** for finance & graphics applications  
-- Architecting scalable **AI-driven platforms** (With the help of claude) 
-- Leading and mentoring engineering teams  
-- Building and designing video games!
-- Specialize in C/C++/C# 
+I focus on creating robust tools and pipelines that empower engineers, designers, and content teams to move faster and ship better products. My background spans systems programming, game development, and scalable software architecture.
+
+Core strengths:
+- Building **performance-critical C++ systems**
+- Designing and implementing **developer tools & editor extensions**
+- Architecting scalable, maintainable **production pipelines**
+- Profiling, optimization, and low-level debugging
+- Bridging engineering and content teams through better tooling
 
 ---
 
 ### 💻 What I Do
-- 🎓 Design **industry-aligned CS curricula** (AI, Cybersecurity, Game Engines, HFT systems)  
-- 🏗️ Develop **high-performance C++ systems** with a focus on low-latency and reliability  
-- 🌐 Build SaaS platforms leveraging **AI + decentralized networks**  
-- 🧑‍🏫 Lead workshops, courses, and international initiatives to prepare students for the future of tech  
+- 🧰 Develop **custom tools, automation systems, and workflow pipelines**
+- 🏗️ Engineer **high-performance C++ systems** with strong emphasis on memory, threading, and reliability
+- 🎮 Build and extend systems within **game engines and real-time environments**
+- 🔍 Optimize codebases through profiling, refactoring, and performance analysis
+- 🤝 Collaborate cross-functionally to improve iteration speed and production stability
 
 ---
 
 ### 📌 Highlights
-- 🏫 Founded **ROC Tech Prep**, a nonprofit delivering tuition-free CS education to underserved students  
-- 🌍 Partnering globally to build accelerated CS programs (AI, Cyber, GameDev)  
-- 💼 Consulted with Fortune 500s & startups on **engineering leadership, education, and scalable systems**  
-- 📚 Author of multiple **computer science textbooks & technical curricula**  
+- 🎮 Built and scaled **GameDevHQ**, a platform supporting thousands of developers learning production-level game development  
+- 💼 Consulted with startups and established companies on **engineering architecture, tooling, and scalable systems**
+- 📚 Author of multiple **computer science textbooks and technical curricula**
+- 🚀 Led development of real-time systems and developer-facing platforms used in production environments
 
 ---
 
 ### 🔧 Tech Stack
-- **Languages**: C++, C, C#, Python, Rust, JavaScript  
-- **Systems**: High-performance trading systems, real-time simulation engines, distributed computing  
-- **AI/ML**: Model optimization, inference pipelines, decentralized AI networks (Bittensor, PyTorch)  
-- **Other**: Unity, Unreal Engine, SFML, Blockchain apps (Solana, Ethereum)  
+- **Languages**: C++, C#, C, Python  
+- **Focus Areas**: Tools engineering, real-time systems, editor scripting, pipeline automation  
+- **Engines / Frameworks**: Unreal Engine, Unity  
+- **Systems**: Multithreading, memory management, performance profiling, build systems  
+- **Other**: Automation tooling, CI workflows, content pipeline support  
+
 
 ---
 
