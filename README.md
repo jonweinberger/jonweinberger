@@ -1,25 +1,29 @@
 ## Hi there 👋 I'm Jonathan Weinberger
 
 ### 🚀 About Me
-I’m a **Principal Software Engineer & Tools Developer** specializing in **C++ and C#**, with deep experience building **real-time systems, developer tooling, and high-performance applications**.
+I’m a **Principal Software Engineer, Tools Developer, and Game Developer** specializing in **C++ and C#**, with deep experience building **real-time systems, game engine technology, developer tooling, and high-performance applications**.
 
-I focus on creating robust tools and pipelines that empower engineers, designers, and content teams to move faster and ship better products. My background spans systems programming, game development, and scalable software architecture.
+I’m passionate about game development and interactive systems, and I love working at the intersection of **performance, creativity, and production**. My background spans systems programming, gameplay systems, engine development, and scalable software architecture.
+
+I focus on creating robust tools, pipelines, and runtime systems that empower engineers, designers, and content teams to move faster and ship better games.
 
 Core strengths:
-- Building **performance-critical C++ systems**
-- Designing and implementing **developer tools & editor extensions**
-- Architecting scalable, maintainable **production pipelines**
-- Profiling, optimization, and low-level debugging
-- Bridging engineering and content teams through better tooling
+- 🎮 Designing and implementing **gameplay and real-time systems**
+- ⚙️ Building **performance-critical C++ systems**
+- 🧰 Designing and developing **developer tools & editor extensions**
+- 🏗️ Architecting scalable, maintainable **production pipelines**
+- 🔍 Profiling, optimization, and low-level debugging
+- 🤝 Bridging engineering and creative teams through better tooling
 
 ---
 
 ### 💻 What I Do
-- 🧰 Develop **custom tools, automation systems, and workflow pipelines**
-- 🏗️ Engineer **high-performance C++ systems** with strong emphasis on memory, threading, and reliability
-- 🎮 Build and extend systems within **game engines and real-time environments**
-- 🔍 Optimize codebases through profiling, refactoring, and performance analysis
-- 🤝 Collaborate cross-functionally to improve iteration speed and production stability
+- 🎮 Develop and extend systems within **game engines and real-time environments**
+- 🧰 Build **custom tools, automation systems, and workflow pipelines**
+- 🏗️ Engineer **high-performance C++ and C# systems** with strong emphasis on memory, threading, and reliability
+- 🔍 Optimize complex codebases through profiling, refactoring, and performance analysis
+- 🧩 Design maintainable software architectures that scale across teams and projects
+- 🤝 Collaborate cross-functionally to improve iteration speed, stability, and creative flexibility
 
 ---
 
